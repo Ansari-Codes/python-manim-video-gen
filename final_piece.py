@@ -160,7 +160,7 @@ for scene in created_scenes:
         HEADER = """import os
 os.environ["PATH"] += os.pathsep + os.path.abspath("sox")
 os.environ["PATH"] += os.pathsep + os.path.abspath("ffmpeg/bin")
-os.environ["PATH"] += os.pathsep + r"C:\\Users\\Paradise Computers\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64"
+os.environ["PATH"] += os.path.join(os.environ["USERPROFILE"], r"AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64")
 
     """
         temp_file.write_text(
